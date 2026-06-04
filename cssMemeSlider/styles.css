@@ -118,5 +118,11 @@ input{
 }
 
 @media(max-width:1023px){
-    
+    .interactiv-container{
+        flex-direction: column-reverse;
+        
+    }
+    .text-container{
+        align-self: flex-start;
+    }
 }
