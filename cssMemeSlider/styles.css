@@ -2,7 +2,7 @@
 
 body{
     margin: 0 auto;
- 
+    max-width: 90rem;
 }
 
 
@@ -12,16 +12,23 @@ body{
     flex-direction: column;
     padding: 1.25rem;
     color: white;
+    gap: 1.25rem;
+}
+.slide{
+    height: 100%;
 }
 
 .image-container{
-    
+    height: 40rem;
     
     border-radius: 1.25rem;
 }
 .image{
     border-radius: 1.25rem;
     width: 100%;
+    height: auto;
+    object-fit: cover;
+    
 }
 
 .interactiv-container{
@@ -42,9 +49,6 @@ label:hover{
     background-color: rgb(136, 255, 0);
 }
 
-label:active{
-    background-color: blue;
-}
 
 .button-container{
     display: flex;
@@ -65,6 +69,8 @@ input{
     display: flex;
 }
 
+
+
 #s2:checked ~ .image-container #slide2{
     display: flex;
 }
@@ -75,4 +81,42 @@ input{
 
 #s4:checked ~ .image-container #slide4{
     display: flex;
+}
+
+#s1:checked ~ .interactiv-container .button-container #label1{
+    background-color: blue;
+}
+#s2:checked ~ .interactiv-container .button-container #label2{
+    background-color: blue;
+}
+#s3:checked ~ .interactiv-container .button-container #label3{
+    background-color: blue;
+}
+#s4:checked ~ .interactiv-container .button-container #label4{
+    background-color: blue;
+}
+
+.info{
+    display: none;
+}
+
+
+#s1:checked ~ .interactiv-container  #info1{
+    display: flex;
+}
+
+#s2:checked ~ .interactiv-container  #info2{
+    display: flex;
+}
+
+#s3:checked ~ .interactiv-container  #info3{
+    display: flex;
+}
+
+#s4:checked ~ .interactiv-container  #info4{
+    display: flex;
+}
+
+@media(max-width:1023px){
+    
 }
